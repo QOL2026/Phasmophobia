@@ -1,49 +1,72 @@
-# 👻 Quality of Life for Phasmophobia
+<div align="center">
 
-Welcome! This project collects **newly created maps and utilities** that add quality-of-life features to *Phasmophobia* that the game doesn't currently have.
+# Phasmophobia Maps
 
-These tools are meant to **supplement your gameplay, not replace it**. They **do not reveal the ghost**. Finding and identifying it is still up to you and your team.
+**Clear, up-to-date floor plans for every Phasmophobia location — with the game's own room names.**
 
-\---
+![Maps](https://img.shields.io/badge/maps-18-purple)
+![Game](https://img.shields.io/badge/Phasmophobia-Dec%202026%20update-green)
+![Format](https://img.shields.io/badge/format-PNG-blue)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
-## 📦 What's Inside
+</div>
 
-|Folder|Description|
-|-|-|
-|**New Phasmo Maps**|Newly created maps for Phasmophobia locations|
-|**QOL Utilities**|Utilities that add quality-of-life features, including **PhasmoSanityHunt**|
+## What's on each map
 
-\---
+| | |
+|---|---|
+| 🏠 **Rooms** | Every ghost room, labelled with the exact name the game uses |
+| ⚡ **Fuse box** | Possible fuse box spawn locations |
+| 🔴 **Cursed objects** | Possible cursed object spawn locations |
+| 🔑 **Keys** | Locked rooms and key spawns, where the map has them |
+| 📹 **Cameras & exits** | Exterior CCTV cameras, front entrance and exit doors |
+| 🪜 **Floors** | Every floor side by side, with stairs and their direction |
+| ℹ️ **Map information** | Room count per floor and spawn counts at a glance |
 
-## ⚙️ Requirements
+## Maps
 
-* Windows PC with *Phasmophobia* installed
-* **.NET 8** runtime ([download from Microsoft](https://dotnet.microsoft.com/download/dotnet/8.0))
+| Map | Version |
+|---|---|
+| 6 Tanglewood Drive | Reworked house |
+| 10 Ridgeview Court | Full map |
+| 13 Willow Street | Reworked house |
+| 42 Edgefield Road | **New — December 2026 rework** (new bedroom names, Basement Office) |
+| Bleasdale Farmhouse | Reworked house |
+| Grafton Farmhouse | Reworked house |
+| Camp Woodwind | Full map |
+| Maple Lodge Campsite | Full map |
+| Point Hope | Full map |
+| Point Hope | Restricted |
+| Nell's Diner | Full map |
+| Brownstone High School | Full map |
+| Brownstone High School | Restricted |
+| Prison | Full map |
+| Prison | Alternate layout |
+| Prison | Restricted |
+| Sunny Meadows | Full map |
+| Sunny Meadows | Restricted |
 
-\---
+## Features
 
-## 🚀 Getting Started
+- **Game-accurate names** — room labels are checked against the names the game itself shows, so what you read on the map is what you see in the truck.
+- **Kept current** — maps are updated after game patches and map reworks (42 Edgefield Road is already on the December 2026 layout).
+- **Restricted versions** — separate maps for the smaller Restricted layouts.
+- **Print and screen friendly** — 1536 × 1024 PNGs that read well on a second monitor, a tablet or paper.
 
-1. Click the green **Code** button at the top of this page, then **Download ZIP**.
-2. Extract the ZIP to a folder on your computer.
-3. Make sure the **.NET 8** runtime is installed.
-4. Open the folder for the map or utility you want and follow any instructions included there.
+## Use
 
-\---
+1. Open the map you want from the list of files above.
+2. Click **Download** (or right-click the image and save it).
+3. Keep it open on a second screen, a phone or a tablet while you play — or print it.
 
-## ⚠️ Disclaimer: Use at Your Own Risk
+## Changes
 
-* These utilities **may violate the game's standards or terms of service**. Using them is **at your own risk**, and you are responsible for any consequences to your game account.
-* The files in this repository **do not contain viruses**. As with any software you download, you're welcome to scan them yourself before running them.
-* This is an **unofficial, fan-made project**. It is not affiliated with, endorsed by, or supported by Kinetic Games, the developer of *Phasmophobia*.
+- **December 2026** — this repo now offers maps only; the earlier utilities have been retired. 42 Edgefield Road redrawn for the rework, room names corrected across all maps, credit line added to every map.
 
-\---
+## Disclaimer
 
-## 💬 Feedback
+Fan-made maps. Not affiliated with or endorsed by Kinetic Games. Phasmophobia is a trademark of Kinetic Games Limited.
 
-Found a bug or have an idea for a new quality-of-life feature? Open an **Issue** on this repository.
+## License
 
-Happy hunting! 🕯️
-
-
-
+[MIT](LICENSE) © 2026 QOL2026
