@@ -46,7 +46,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | Prison | Alternate layout | v1.0 | 2026-12-09 |
 | Prison | Restricted | v1.0 | 2026-12-09 |
 | Sunny Meadows | Full map | v1.0 | 2026-12-09 |
-| Sunny Meadows | Restricted | **v2.0** | 2026-12-09 |
+| Sunny Meadows | Restricted | **v2.1** | 2026-12-09 |
 
 ### Versioning
 
@@ -68,6 +68,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 
 ## Changes
 
+- **2026-12-09 — Sunny Meadows Restricted v2.1** — boarded-off basement areas marked (checked in-game): the east end of the basement and the room between the Morgue and the Operating Room.
 - **2026-12-09 — Sunny Meadows Restricted v2.0** — redrawn from the game's own truck map: the ground-floor entrance block and Chapel, plus the basement hospital wing (Morgue, Operating Room, Hospital Rooms 1–5, Matron Office and more), all with in-game room names.
 - **2026-12-09 — Nell's Diner v1.1** — Staff Bathroom, Janitor's Closet and Cooler Room labels moved to the rooms they really are (checked in-game).
 - **2026-12-09 — all maps v1.0** — versions and dates added to every map. This repo now offers maps only; the earlier utilities have been retired. 42 Edgefield Road redrawn for the rework, room names corrected across all maps, credit line added to every map. Map Information boxes on every map checked against what each map shows: room counts, cursed object and fuse box counts and exterior cameras corrected; Key Spawns lines removed (no map marks key spawns); Brownstone camera 14 renumbered to match its camera list.
