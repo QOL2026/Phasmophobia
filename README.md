@@ -39,7 +39,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | Maple Lodge Campsite | Full map | v1.0 | 2026-12-09 |
 | Point Hope | Full map | v1.0 | 2026-12-09 |
 | Point Hope | Restricted | v1.0 | 2026-12-09 |
-| Nell's Diner | Full map | v1.0 | 2026-12-09 |
+| Nell's Diner | Full map | v1.1 | 2026-12-09 |
 | Brownstone High School | Full map | v1.0 | 2026-12-09 |
 | Brownstone High School | Restricted | v1.0 | 2026-12-09 |
 | Prison | Full map | v1.0 | 2026-12-09 |
@@ -68,6 +68,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 
 ## Changes
 
+- **2026-12-09 — Nell's Diner v1.1** — Staff Bathroom, Janitor's Closet and Cooler Room labels moved to the rooms they really are (checked in-game).
 - **2026-12-09 — all maps v1.0** — versions and dates added to every map. This repo now offers maps only; the earlier utilities have been retired. 42 Edgefield Road redrawn for the rework, room names corrected across all maps, credit line added to every map. Map Information boxes on every map checked against what each map shows: room counts, cursed object and fuse box counts and exterior cameras corrected; Key Spawns lines removed (no map marks key spawns); Brownstone camera 14 renumbered to match its camera list.
 
 ## Disclaimer
