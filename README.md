@@ -45,7 +45,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | Prison | Full map | v1.0 | 2026-12-09 |
 | Prison | Alternate layout | v1.0 | 2026-12-09 |
 | Prison | Restricted | v1.0 | 2026-12-09 |
-| Sunny Meadows | Full map | v1.0 | 2026-12-09 |
+| Sunny Meadows | Full map | **v2.1** | 2026-12-09 |
 | Sunny Meadows | Restricted | **v2.1** | 2026-12-09 |
 
 ### Versioning
@@ -68,6 +68,8 @@ Every map shows its version and date at the bottom, next to the credit line (for
 
 ## Changes
 
+- **2026-12-09 — Sunny Meadows v2.1** — full walk-through: 53 of the 58 rooms labelled with their in-game names (service block, courtyard-side rooms, Male/Female Rooms 1–5, bathrooms); a boarded-off basement room marked.
+- **2026-12-09 — Sunny Meadows v2.0** — redrawn from the game's own truck map (Floor 1 and the basement), with in-game room names placed from a walk-through. Rooms not yet walked are listed on the map and will be labelled in a later update.
 - **2026-12-09 — Sunny Meadows Restricted v2.1** — boarded-off basement areas marked (checked in-game): the east end of the basement and the room between the Morgue and the Operating Room.
 - **2026-12-09 — Sunny Meadows Restricted v2.0** — redrawn from the game's own truck map: the ground-floor entrance block and Chapel, plus the basement hospital wing (Morgue, Operating Room, Hospital Rooms 1–5, Matron Office and more), all with in-game room names.
 - **2026-12-09 — Nell's Diner v1.1** — Staff Bathroom, Janitor's Closet and Cooler Room labels moved to the rooms they really are (checked in-game).
