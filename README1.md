@@ -1,0 +1,81 @@
+<div align="center">
+
+# Phasmophobia Maps
+
+**Clear, up-to-date floor plans for every Phasmophobia location — with the game's own room names.**
+
+![Maps](https://img.shields.io/badge/maps-18-purple)
+![Game](https://img.shields.io/badge/Phasmophobia-Dec%202026%20update-green)
+![Format](https://img.shields.io/badge/format-PNG-blue)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+</div>
+
+## What's on each map
+
+| | |
+|---|---|
+| 🏠 **Rooms** | Every ghost room, labelled with the exact name the game uses |
+| ⚡ **Fuse box** | Possible fuse box spawn locations |
+| 🔴 **Cursed objects** | Possible cursed object spawn locations |
+| 🔑 **Keys** | Locked rooms and key spawns, where the map has them |
+| 📹 **Cameras & exits** | Exterior CCTV cameras, front entrance and exit doors |
+| 🪜 **Floors** | Every floor side by side, with stairs and their direction |
+| ℹ️ **Map information** | Room count per floor and spawn counts at a glance |
+
+## Maps
+
+Every map shows its version and date at the bottom, next to the credit line (for example **Map v1.0 · updated 2026-12-09**). If the version on your copy is lower than the one listed here, download the map again.
+
+| Map | Layout | Version | Updated |
+|---|---|---|---|
+| 6 Tanglewood Drive | Reworked house | v1.0 | 2026-12-09 |
+| 10 Ridgeview Court | Full map | v1.0 | 2026-12-09 |
+| 13 Willow Street | Reworked house | v1.0 | 2026-12-09 |
+| 42 Edgefield Road | **December 2026 rework** | v1.0 | 2026-12-09 |
+| Bleasdale Farmhouse | Reworked house | v1.0 | 2026-12-09 |
+| Grafton Farmhouse | Reworked house | v1.0 | 2026-12-09 |
+| Camp Woodwind | Full map | v1.0 | 2026-12-09 |
+| Maple Lodge Campsite | Full map | v1.0 | 2026-12-09 |
+| Point Hope | Full map | v1.0 | 2026-12-09 |
+| Point Hope | Restricted | v1.0 | 2026-12-09 |
+| Nell's Diner | Full map | v1.1 | 2026-12-09 |
+| Brownstone High School | Full map | v1.0 | 2026-12-09 |
+| Brownstone High School | Restricted | v1.0 | 2026-12-09 |
+| Prison | Full map | v1.0 | 2026-12-09 |
+| Prison | Alternate layout | v1.0 | 2026-12-09 |
+| Prison | Restricted | v1.0 | 2026-12-09 |
+| Sunny Meadows | Full map | v1.0 | 2026-12-09 |
+| Sunny Meadows | Restricted | **v2.0** | 2026-12-09 |
+
+### Versioning
+
+- **Minor update (v1.0 → v1.1)** — corrections: a room name, a new fuse box or cursed object spot, info box fixes.
+- **Major update (v1.x → v2.0)** — the map is redrawn, usually because the game reworked the location.
+
+## Features
+
+- **Game-accurate names** — room labels are checked against the names the game itself shows, so what you read on the map is what you see in the truck.
+- **Kept current** — maps are updated after game patches and map reworks (42 Edgefield Road is already on the December 2026 layout).
+- **Restricted versions** — separate maps for the smaller Restricted layouts.
+- **Print and screen friendly** — 1536 × 1024 PNGs that read well on a second monitor, a tablet or paper.
+
+## Use
+
+1. Open the map you want from the list of files above.
+2. Click **Download** (or right-click the image and save it).
+3. Keep it open on a second screen, a phone or a tablet while you play — or print it.
+
+## Changes
+
+- **2026-12-09 — Sunny Meadows Restricted v2.0** — redrawn from the game's own truck map: the ground-floor entrance block and Chapel, plus the basement hospital wing (Morgue, Operating Room, Hospital Rooms 1–5, Matron Office and more), all with in-game room names.
+- **2026-12-09 — Nell's Diner v1.1** — Staff Bathroom, Janitor's Closet and Cooler Room labels moved to the rooms they really are (checked in-game).
+- **2026-12-09 — all maps v1.0** — versions and dates added to every map. This repo now offers maps only; the earlier utilities have been retired. 42 Edgefield Road redrawn for the rework, room names corrected across all maps, credit line added to every map. Map Information boxes on every map checked against what each map shows: room counts, cursed object and fuse box counts and exterior cameras corrected; Key Spawns lines removed (no map marks key spawns); Brownstone camera 14 renumbered to match its camera list.
+
+## Disclaimer
+
+Fan-made maps. Not affiliated with or endorsed by Kinetic Games. Phasmophobia is a trademark of Kinetic Games Limited.
+
+## License
+
+[MIT](LICENSE) © 2026 QOL2026
