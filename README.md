@@ -37,7 +37,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | Grafton Farmhouse | Reworked house | v1.0 | 2026-12-09 |
 | Camp Woodwind | Full map | v1.0 | 2026-12-09 |
 | Maple Lodge Campsite | Full map | v1.0 | 2026-12-09 |
-| Point Hope | Full map | v1.0 | 2026-12-09 |
+| Point Hope | Full map | **v2.0** | 2026-12-09 |
 | Point Hope | Restricted | v1.0 | 2026-12-09 |
 | Nell's Diner | Full map | v1.1 | 2026-12-09 |
 | Brownstone High School | Full map | v1.0 | 2026-12-09 |
@@ -68,6 +68,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 
 ## Changes
 
+- **2026-12-09 — Point Hope v2.0** — all 10 floors replaced with the game's own truck-map images; every room name checked on a full walk of the lighthouse; fuse box confirmed in the Master Bedroom Hallway (floor 6).
 - **2026-12-09 — Sunny Meadows v2.1** — full walk-through: 53 of the 58 rooms labelled with their in-game names (service block, courtyard-side rooms, Male/Female Rooms 1–5, bathrooms); a boarded-off basement room marked.
 - **2026-12-09 — Sunny Meadows v2.0** — redrawn from the game's own truck map (Floor 1 and the basement), with in-game room names placed from a walk-through. Rooms not yet walked are listed on the map and will be labelled in a later update.
 - **2026-12-09 — Sunny Meadows Restricted v2.1** — boarded-off basement areas marked (checked in-game): the east end of the basement and the room between the Morgue and the Operating Room.
