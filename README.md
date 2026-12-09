@@ -25,26 +25,33 @@
 
 ## Maps
 
-| Map | Version |
-|---|---|
-| 6 Tanglewood Drive | Reworked house |
-| 10 Ridgeview Court | Full map |
-| 13 Willow Street | Reworked house |
-| 42 Edgefield Road | **New — December 2026 rework** (new bedroom names, Basement Office) |
-| Bleasdale Farmhouse | Reworked house |
-| Grafton Farmhouse | Reworked house |
-| Camp Woodwind | Full map |
-| Maple Lodge Campsite | Full map |
-| Point Hope | Full map |
-| Point Hope | Restricted |
-| Nell's Diner | Full map |
-| Brownstone High School | Full map |
-| Brownstone High School | Restricted |
-| Prison | Full map |
-| Prison | Alternate layout |
-| Prison | Restricted |
-| Sunny Meadows | Full map |
-| Sunny Meadows | Restricted |
+Every map shows its version and date at the bottom, next to the credit line (for example **Map v1.0 · updated 2026-12-09**). If the version on your copy is lower than the one listed here, download the map again.
+
+| Map | Layout | Version | Updated |
+|---|---|---|---|
+| 6 Tanglewood Drive | Reworked house | v1.0 | 2026-12-09 |
+| 10 Ridgeview Court | Full map | v1.0 | 2026-12-09 |
+| 13 Willow Street | Reworked house | v1.0 | 2026-12-09 |
+| 42 Edgefield Road | **December 2026 rework** | v1.0 | 2026-12-09 |
+| Bleasdale Farmhouse | Reworked house | v1.0 | 2026-12-09 |
+| Grafton Farmhouse | Reworked house | v1.0 | 2026-12-09 |
+| Camp Woodwind | Full map | v1.0 | 2026-12-09 |
+| Maple Lodge Campsite | Full map | v1.0 | 2026-12-09 |
+| Point Hope | Full map | v1.0 | 2026-12-09 |
+| Point Hope | Restricted | v1.0 | 2026-12-09 |
+| Nell's Diner | Full map | v1.0 | 2026-12-09 |
+| Brownstone High School | Full map | v1.0 | 2026-12-09 |
+| Brownstone High School | Restricted | v1.0 | 2026-12-09 |
+| Prison | Full map | v1.0 | 2026-12-09 |
+| Prison | Alternate layout | v1.0 | 2026-12-09 |
+| Prison | Restricted | v1.0 | 2026-12-09 |
+| Sunny Meadows | Full map | v1.0 | 2026-12-09 |
+| Sunny Meadows | Restricted | v1.0 | 2026-12-09 |
+
+### Versioning
+
+- **Minor update (v1.0 → v1.1)** — corrections: a room name, a new fuse box or cursed object spot, info box fixes.
+- **Major update (v1.x → v2.0)** — the map is redrawn, usually because the game reworked the location.
 
 ## Features
 
@@ -61,7 +68,7 @@
 
 ## Changes
 
-- **December 2026** — this repo now offers maps only; the earlier utilities have been retired. 42 Edgefield Road redrawn for the rework, room names corrected across all maps, credit line added to every map.
+- **2026-12-09 — all maps v1.0** — versions and dates added to every map. This repo now offers maps only; the earlier utilities have been retired. 42 Edgefield Road redrawn for the rework, room names corrected across all maps, credit line added to every map. Map Information boxes on every map checked against what each map shows: room counts, cursed object and fuse box counts and exterior cameras corrected; Key Spawns lines removed (no map marks key spawns); Brownstone camera 14 renumbered to match its camera list.
 
 ## Disclaimer
 
