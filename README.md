@@ -44,7 +44,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | Brownstone High School | Restricted | **v2.0** | 2026-12-10 |
 | Prison | Full map | **v1.1** | 2026-12-10 |
 | Prison | Alternate layout | v1.0 | 2026-12-09 |
-| Prison | Restricted | v1.0 | 2026-12-09 |
+| Prison | Restricted | **v1.1** | 2026-12-10 |
 | Sunny Meadows | Full map | **v2.1** | 2026-12-09 |
 | Sunny Meadows | Restricted | **v2.1** | 2026-12-09 |
 
@@ -69,6 +69,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 
 ## Changes
 
+- **2026-12-10 — Prison Restricted v1.1** — play area checked on a walk (the Library is boarded up and stays off the map); Public Visitation label moved to the aisle beside Prisoner Visitation, where it really is; cursed object count corrected to 6 (five by the front doors, Summoning Circle at the top of the Entrance, Haunted Mirror beside it).
 - **2026-12-10 — Prison v1.1** — all 31 rooms checked on a full walk of both floors. Floor 1: Main Hallway and the front block brought to their true depth (they were drawn too tall); visitation rooms relabelled where they really are (Visitation Security across the top, Prisoner Visitation and Public Visitation side by side below it); Inspection added at the front; room count and cursed object count corrected in the info box.
 - **2026-12-10 — Brownstone High School Restricted v2.0** — redrawn for the current play area: you enter by the left front door on Floor 1 and go straight up the stairs; play is on the front-left of Floor 2 (Classrooms 20, 21, 22, 32, 33, 34, Lecture Hall, Boys and Boys Teacher bathrooms). Closed areas hatched. Cursed objects (five at the foot of the stairs, Summoning Circle in the 2nd floor corridor) and the fuse box placed from the game.
 - **2026-12-10 — Brownstone High School v1.5** — both floors checked room by room against a full walk (every classroom, bathroom, storage and science room); first floor: right-hand teacher bathroom relabelled Girls Teacher Bathroom, right-hand storage relabelled (Scl CR 1).
