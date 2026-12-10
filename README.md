@@ -33,7 +33,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | 10 Ridgeview Court | Full map | v1.0 | 2026-12-09 |
 | 13 Willow Street | Reworked house | **v2.3** | 2026-12-09 |
 | 42 Edgefield Road | **December 2026 rework** | v1.0 | 2026-12-09 |
-| Bleasdale Farmhouse | Reworked house | v1.0 | 2026-12-09 |
+| Bleasdale Farmhouse | Reworked house | **v2.5** | 2026-12-10 |
 | Grafton Farmhouse | Reworked house | **v2.5** | 2026-12-10 |
 | Camp Woodwind | Full map | v1.0 | 2026-12-09 |
 | Maple Lodge Campsite | Full map | v1.0 | 2026-12-09 |
@@ -68,6 +68,12 @@ Every map shows its version and date at the bottom, next to the credit line (for
 
 ## Changes
 
+- **2026-12-10 — Bleasdale Farmhouse v2.5** — Attic Hallway: fuse box moved to its true spot mid-corridor; label moved outside with an arrow so the corridor isn't crowded.
+- **2026-12-10 — Bleasdale Farmhouse v2.4** — Attic Hallway: landing shown at the top of the first flight, before the turn up to the attic.
+- **2026-12-10 — Bleasdale Farmhouse v2.3** — Attic Hallway: first flight of steps drawn in the corridor, fuse box shown on its wall.
+- **2026-12-10 — Bleasdale Farmhouse v2.2** — floor 2: the Attic Hallway redrawn as the narrow corridor it is (door beside the Master Bathroom door, fuse box on its left wall, stairs to a landing then right up to the attic); Study made taller to match.
+- **2026-12-10 — Bleasdale Farmhouse v2.1** — header now shows the real front of the house.
+- **2026-12-10 — Bleasdale Farmhouse v2.0** — all three floors moved and resized to match the game's truck map; the Attic Hallway (with the fuse box and the attic stairs) added on floor 2; clearer icon key; original artwork kept; all 21 rooms checked on a walk.
 - **2026-12-10 — Grafton Farmhouse v2.5** — clearer header photo of the whole house and porch.
 - **2026-12-10 — Grafton Farmhouse v2.4** — clearer icon key: "Cursed object spot" covers any red icon; the Key line (no keys on this map) is replaced by the glowing summoning circle.
 - **2026-12-10 — Grafton Farmhouse v2.3** — header now shows the real front of the house.
