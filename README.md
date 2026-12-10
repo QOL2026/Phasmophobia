@@ -33,7 +33,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | 10 Ridgeview Court | Full map | v1.0 | 2026-12-09 |
 | 13 Willow Street | Reworked house | **v2.3** | 2026-12-09 |
 | 42 Edgefield Road | **December 2026 rework** | v1.0 | 2026-12-09 |
-| Bleasdale Farmhouse | Reworked house | **v2.5** | 2026-12-10 |
+| Bleasdale Farmhouse | Reworked house | **v2.7** | 2026-12-10 |
 | Grafton Farmhouse | Reworked house | **v2.5** | 2026-12-10 |
 | Camp Woodwind | Full map | v1.0 | 2026-12-09 |
 | Maple Lodge Campsite | Full map | v1.0 | 2026-12-09 |
@@ -68,6 +68,8 @@ Every map shows its version and date at the bottom, next to the credit line (for
 
 ## Changes
 
+- **2026-12-10 — Bleasdale Farmhouse v2.7** — Tea Room cursed object spot (music box) moved to the middle of the north wall, where it really spawns.
+- **2026-12-10 — Bleasdale Farmhouse v2.6** — attic: tarot cards spot moved to where they really spawn (the mouth of the Attic Bedroom dormer); the dormer is shown open to the bedroom.
 - **2026-12-10 — Bleasdale Farmhouse v2.5** — Attic Hallway: fuse box moved to its true spot mid-corridor; label moved outside with an arrow so the corridor isn't crowded.
 - **2026-12-10 — Bleasdale Farmhouse v2.4** — Attic Hallway: landing shown at the top of the first flight, before the turn up to the attic.
 - **2026-12-10 — Bleasdale Farmhouse v2.3** — Attic Hallway: first flight of steps drawn in the corridor, fuse box shown on its wall.
