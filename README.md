@@ -34,7 +34,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | 13 Willow Street | Reworked house | **v2.3** | 2026-12-09 |
 | 42 Edgefield Road | **December 2026 rework** | v1.0 | 2026-12-09 |
 | Bleasdale Farmhouse | Reworked house | v1.0 | 2026-12-09 |
-| Grafton Farmhouse | Reworked house | **v2.3** | 2026-12-10 |
+| Grafton Farmhouse | Reworked house | **v2.5** | 2026-12-10 |
 | Camp Woodwind | Full map | v1.0 | 2026-12-09 |
 | Maple Lodge Campsite | Full map | v1.0 | 2026-12-09 |
 | Point Hope | Full map | **v2.0** | 2026-12-09 |
@@ -68,6 +68,8 @@ Every map shows its version and date at the bottom, next to the credit line (for
 
 ## Changes
 
+- **2026-12-10 — Grafton Farmhouse v2.5** — clearer header photo of the whole house and porch.
+- **2026-12-10 — Grafton Farmhouse v2.4** — clearer icon key: "Cursed object spot" covers any red icon; the Key line (no keys on this map) is replaced by the glowing summoning circle.
 - **2026-12-10 — Grafton Farmhouse v2.3** — header now shows the real front of the house.
 - **2026-12-10 — Grafton Farmhouse v2.2** — soft red glow around the summoning circle in the Child Bedroom so it stands out (red, to match the cursed object icon); all 14 rooms now walked.
 - **2026-12-10 — Grafton Farmhouse v2.0** — floors 1 and 2 moved and resized to match the game's truck map (the old drawing was too wide and too short); original artwork kept; 13 of 14 rooms checked on a walk.
