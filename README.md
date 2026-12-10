@@ -4,7 +4,7 @@
 
 **Clear, up-to-date floor plans for every Phasmophobia location — with the game's own room names.**
 
-![Maps](https://img.shields.io/badge/maps-18-purple)
+![Maps](https://img.shields.io/badge/maps-17-purple)
 ![Game](https://img.shields.io/badge/Phasmophobia-Dec%202026%20update-green)
 ![Format](https://img.shields.io/badge/format-PNG-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
@@ -43,7 +43,6 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | Brownstone High School | Full map | **v1.5** | 2026-12-10 |
 | Brownstone High School | Restricted | **v2.0** | 2026-12-10 |
 | Prison | Full map | **v1.1** | 2026-12-10 |
-| Prison | Alternate layout | v1.0 | 2026-12-09 |
 | Prison | Restricted | **v1.1** | 2026-12-10 |
 | Sunny Meadows | Full map | **v2.1** | 2026-12-09 |
 | Sunny Meadows | Restricted | **v2.1** | 2026-12-09 |
