@@ -35,7 +35,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | 42 Edgefield Road | **December 2026 rework** | v1.0 | 2026-12-09 |
 | Bleasdale Farmhouse | Reworked house | **v2.8** | 2026-12-10 |
 | Grafton Farmhouse | Reworked house | **v2.5** | 2026-12-10 |
-| Camp Woodwind | Full map | v1.0 | 2026-12-09 |
+| Camp Woodwind | Full map | **v1.3** | 2026-12-10 |
 | Maple Lodge Campsite | Full map | v1.0 | 2026-12-09 |
 | Point Hope | Full map | **v2.0** | 2026-12-09 |
 | Point Hope | Restricted | **v2.0** | 2026-12-09 |
@@ -68,6 +68,8 @@ Every map shows its version and date at the bottom, next to the credit line (for
 
 ## Changes
 
+- **2026-12-10 — Camp Woodwind v1.3** — picnic tables redrawn cleanly in their real orientation (side to side, one above the other), tarot cards placed on the top table.
+- **2026-12-10 — Camp Woodwind v1.1** — picnic tables moved to where they really stand (by the tarot cards spot, next to the White Tent); all 11 areas checked on a walk; all 7 cursed object spots and the generator (fuse box) checked in game — Ouija Board (Games Tent), Music Box (Yellow Tent), Tarot Cards (Picnic Area), Summoning Circle (Food Tent), Haunted Mirror (Kids Area, by the Picnic Area), Monkey Paw (Lovers Bench), Voodoo Doll (Kids Area, by the small tent).
 - **2026-12-10 — Bleasdale Farmhouse v2.8** — all 7 cursed object spots checked against the game: Ouija Board (Living Room), Music Box (Tea Room), Summoning Circle (Utility Room), Voodoo Doll (Master Bedroom), Monkey Paw (Study — moved to the north-west corner), Haunted Mirror (Trophy Room), Tarot Cards (Attic Bedroom).
 - **2026-12-10 — Bleasdale Farmhouse v2.7** — Tea Room cursed object spot (music box) moved to the middle of the north wall, where it really spawns.
 - **2026-12-10 — Bleasdale Farmhouse v2.6** — attic: tarot cards spot moved to where they really spawn (the mouth of the Attic Bedroom dormer); the dormer is shown open to the bedroom.
