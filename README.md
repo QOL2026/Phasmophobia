@@ -40,7 +40,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | Point Hope | Full map | **v2.0** | 2026-12-09 |
 | Point Hope | Restricted | **v2.0** | 2026-12-09 |
 | Nell's Diner | Full map | v1.1 | 2026-12-09 |
-| Brownstone High School | Full map | v1.0 | 2026-12-09 |
+| Brownstone High School | Full map | **v1.5** | 2026-12-10 |
 | Brownstone High School | Restricted | v1.0 | 2026-12-09 |
 | Prison | Full map | v1.0 | 2026-12-09 |
 | Prison | Alternate layout | v1.0 | 2026-12-09 |
@@ -68,6 +68,11 @@ Every map shows its version and date at the bottom, next to the credit line (for
 
 ## Changes
 
+- **2026-12-10 — Brownstone High School v1.5** — first floor checked room by room against a full walk; right-hand teacher bathroom relabelled Girls Teacher Bathroom, right-hand storage relabelled (Scl CR 1).
+- **2026-12-10 — Brownstone High School v1.4** — corner rooms labelled (Classroom 12 downstairs, Classroom 32 upstairs); cursed object spots added from the game (Ouija Board, Music Box, Tarot Cards, Haunted Mirror and Monkey Paw in the Lobby, Summoning Circle at the Lobby end of the corridor).
+- **2026-12-10 — Brownstone High School v1.3** — both floors: the side corridors now run down to the front wall (between the corner rooms and the front classrooms), as on the truck map; the front classrooms are narrowed to fit.
+- **2026-12-10 — Brownstone High School v1.2** — front classrooms back to their original depth (a walk measured them and the v1.1 stretch was wrong).
+- **2026-12-10 — Brownstone High School v1.1** — front classrooms stretched to the front wall (undone in v1.2).
 - **2026-12-10 — Camp Woodwind v1.3** — picnic tables redrawn cleanly in their real orientation (side to side, one above the other), tarot cards placed on the top table.
 - **2026-12-10 — Camp Woodwind v1.1** — picnic tables moved to where they really stand (by the tarot cards spot, next to the White Tent); all 11 areas checked on a walk; all 7 cursed object spots and the generator (fuse box) checked in game — Ouija Board (Games Tent), Music Box (Yellow Tent), Tarot Cards (Picnic Area), Summoning Circle (Food Tent), Haunted Mirror (Kids Area, by the Picnic Area), Monkey Paw (Lovers Bench), Voodoo Doll (Kids Area, by the small tent).
 - **2026-12-10 — Bleasdale Farmhouse v2.8** — all 7 cursed object spots checked against the game: Ouija Board (Living Room), Music Box (Tea Room), Summoning Circle (Utility Room), Voodoo Doll (Master Bedroom), Monkey Paw (Study — moved to the north-west corner), Haunted Mirror (Trophy Room), Tarot Cards (Attic Bedroom).
