@@ -41,7 +41,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 | Point Hope | Restricted | **v2.0** | 2026-12-09 |
 | Nell's Diner | Full map | v1.1 | 2026-12-09 |
 | Brownstone High School | Full map | **v1.5** | 2026-12-10 |
-| Brownstone High School | Restricted | v1.0 | 2026-12-09 |
+| Brownstone High School | Restricted | **v2.0** | 2026-12-10 |
 | Prison | Full map | v1.0 | 2026-12-09 |
 | Prison | Alternate layout | v1.0 | 2026-12-09 |
 | Prison | Restricted | v1.0 | 2026-12-09 |
@@ -68,6 +68,7 @@ Every map shows its version and date at the bottom, next to the credit line (for
 
 ## Changes
 
+- **2026-12-10 — Brownstone High School Restricted v2.0** — redrawn for the current play area: you enter by the left front door on Floor 1 and go straight up the stairs; play is on the front-left of Floor 2 (Classrooms 20, 21, 22, 32, 33, 34, Lecture Hall, Boys and Boys Teacher bathrooms). Closed areas hatched. Cursed objects (five at the foot of the stairs, Summoning Circle in the 2nd floor corridor) and the fuse box placed from the game.
 - **2026-12-10 — Brownstone High School v1.5** — first floor checked room by room against a full walk; right-hand teacher bathroom relabelled Girls Teacher Bathroom, right-hand storage relabelled (Scl CR 1).
 - **2026-12-10 — Brownstone High School v1.4** — corner rooms labelled (Classroom 12 downstairs, Classroom 32 upstairs); cursed object spots added from the game (Ouija Board, Music Box, Tarot Cards, Haunted Mirror and Monkey Paw in the Lobby, Summoning Circle at the Lobby end of the corridor).
 - **2026-12-10 — Brownstone High School v1.3** — both floors: the side corridors now run down to the front wall (between the corner rooms and the front classrooms), as on the truck map; the front classrooms are narrowed to fit.
